@@ -1,0 +1,10 @@
+{
+  "luci-app-onlineupdate": {
+    "description": "Online update access",
+    "read": {
+      "ubus": {
+        "system": ["board"]
+      }
+    }
+  }
+}
